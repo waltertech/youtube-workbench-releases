@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.8.38",
-  "body": "- 修复封面任务「回收视频及关联原音乐文件夹」被已移除、已回收或重试前的历史失败记录误拦的问题。运行中和排队中的任务、其他可见封面任务、独立失败封面任务，以及非清理类未完成任务仍会阻止回收。\n- 回收预检忽略已失败的内部工作缓存清理任务（`work_cleanup`）。\n- macOS 独立安装包同步升级至 0.8.38（构建号 138）。\n\n支持 Apple Silicon 上的 macOS 26 或更新版本。安装包使用临时签名，未经 Apple 公证。\n\n随附运行时的[对应开源代码](https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.18/YouTubeWorkbench-corresponding-sources.tar.gz)。\n",
+  "tag_name": "v0.8.39",
+  "body": "- 拆分封面（`original_cover`）、审核与回收清理（`batch_review`、`review_cleanup`、`task_cleanup`、`work_cleanup`）、剪辑与普通任务三条独立工作通道，封面可以在清理积压时独立启动。\n- 优化清理任务认领 SQL 与索引，缓存音频保护索引及内置工具完整性校验结果，并将系统废纸篓操作移出 SQLite 写锁，减少连续审核卡顿和写锁超时。原始音频保护和并发路径引用校验继续生效。\n- 关键帧缓存命中与后台空转走只读路径。缩略图状态写回增加锁冲突重试与卡槽恢复机制，精简快照负载，审核后即时更新界面状态。\n- macOS Apple Silicon 独立安装包更新至 0.8.39（139）。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
@@ -8,13 +8,13 @@
       "name": "SHA256SUMS",
       "size": 107,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.38/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.39/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.38-macOS-arm64.dmg",
-      "size": 298144800,
+      "name": "YouTube-Workbench-0.8.39-macOS-arm64.dmg",
+      "size": 290817750,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.38/YouTube-Workbench-0.8.38-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.39/YouTube-Workbench-0.8.39-macOS-arm64.dmg"
     }
   ]
 }
