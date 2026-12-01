@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.8.40",
-  "body": "- 优化封面 Codex 调用流程。自由模式将「封面大标题微调」并入版式分析。新增「成品视觉复核」开关，默认开启，支持全局或单任务关闭，切换后已付费生成的图片仍可使用。优先在本地精准解析符合 TapSave 规范结构的 `文案.txt`，并精简复核提示词中的冗余字段。\n- 减少 Codex Plus 额度消耗。原图独立复核与疑点词核对改用轻量「逐字读取」模型档。仅将版式分析和成品视觉复核传给 Codex 的临时图片附件最长边限制为 1024 px，原图识字保持原清晰度，保留原素材和 1920×1080 交付成品。触及 Codex 账户额度上限时，自动暂停同机其余排队封面任务。\n- 修复飞书连接瞬断后的授权自动恢复。\n- 重编并签名内嵌的 `CoverBridge.app`。macOS Apple Silicon 独立安装包更新至 0.8.40（140）。\n",
+  "tag_name": "v0.8.41",
+  "body": "- 简化发布任务校验逻辑：日期仅作为时间戳筛选条件，不再因跨日或历史日期拦截任务，一周前归属本机的未完成任务刷出后也可正常打开窗口、上传、完成与归档。\n- 移除飞书整行字段对比，避免跨日后看板公式列（如「看板_今日任务」）自动变化导致旧任务被误判为计划变更；保留本机归属、未完成状态、频道 ID 与素材路径的核心校验。\n- 移除磁盘设备编号（`st_dev`）及 `st_ino` 持久化校验，外接盘或云盘重挂后不再误报文件变化；路径可读即放行，路径失效则明确提示。\n- 取消刷新任务、上传及人工核查阶段对大视频的全量 SHA-256 哈希校验，刷出任务时直接读取封面与文案并立即展示；同盘归档改为直接原子移动，跨盘归档保留流式校验与音频保护。\n- macOS Apple Silicon 独立安装包更新至 0.8.41（141）。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
@@ -8,13 +8,13 @@
       "name": "SHA256SUMS",
       "size": 107,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.40/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.41/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.40-macOS-arm64.dmg",
-      "size": 297976952,
+      "name": "YouTube-Workbench-0.8.41-macOS-arm64.dmg",
+      "size": 299940728,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.40/YouTube-Workbench-0.8.40-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.41/YouTube-Workbench-0.8.41-macOS-arm64.dmg"
     }
   ]
 }
