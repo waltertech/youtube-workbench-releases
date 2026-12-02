@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.8.41",
-  "body": "- 简化发布任务校验逻辑：日期仅作为时间戳筛选条件，不再因跨日或历史日期拦截任务，一周前归属本机的未完成任务刷出后也可正常打开窗口、上传、完成与归档。\n- 移除飞书整行字段对比，避免跨日后看板公式列（如「看板_今日任务」）自动变化导致旧任务被误判为计划变更；保留本机归属、未完成状态、频道 ID 与素材路径的核心校验。\n- 移除磁盘设备编号（`st_dev`）及 `st_ino` 持久化校验，外接盘或云盘重挂后不再误报文件变化；路径可读即放行，路径失效则明确提示。\n- 取消刷新任务、上传及人工核查阶段对大视频的全量 SHA-256 哈希校验，刷出任务时直接读取封面与文案并立即展示；同盘归档改为直接原子移动，跨盘归档保留流式校验与音频保护。\n- macOS Apple Silicon 独立安装包更新至 0.8.41（141）。\n",
+  "tag_name": "v0.8.42",
+  "body": "- 放开发布任务的节点并发限制：同节点下已有其他 GM 账号在打开窗口或上传时，其余不同 GM 账号保留原有提示说明，同时「打开窗口」与「上传并填写」按钮保持可点击状态；点击时弹出确认提示，用户确认后可继续打开窗口并上传。\n- 同一个 GM 账号（同一比特窗口）下的多个频道仍严格保持单窗口互斥，避免互相干扰上传；「任务快捷分组」一键每节点一条的快捷筛选保持不变。\n- 优化 Windows 安装包升级流程：安装前自动关闭运行中的客户端及内嵌后端进程，避免覆盖升级时 `.pyd` / `.dll` 文件被占用报错。\n- macOS Apple Silicon 独立安装包更新至 0.8.42（142）。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
@@ -8,13 +8,13 @@
       "name": "SHA256SUMS",
       "size": 107,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.41/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.42/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.41-macOS-arm64.dmg",
-      "size": 299940728,
+      "name": "YouTube-Workbench-0.8.42-macOS-arm64.dmg",
+      "size": 292847180,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.41/YouTube-Workbench-0.8.41-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.42/YouTube-Workbench-0.8.42-macOS-arm64.dmg"
     }
   ]
 }
