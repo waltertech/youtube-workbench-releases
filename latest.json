@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.8.42",
-  "body": "- 放开发布任务的节点并发限制：同节点下已有其他 GM 账号在打开窗口或上传时，其余不同 GM 账号保留原有提示说明，同时「打开窗口」与「上传并填写」按钮保持可点击状态；点击时弹出确认提示，用户确认后可继续打开窗口并上传。\n- 同一个 GM 账号（同一比特窗口）下的多个频道仍严格保持单窗口互斥，避免互相干扰上传；「任务快捷分组」一键每节点一条的快捷筛选保持不变。\n- 优化 Windows 安装包升级流程：安装前自动关闭运行中的客户端及内嵌后端进程，避免覆盖升级时 `.pyd` / `.dll` 文件被占用报错。\n- macOS Apple Silicon 独立安装包更新至 0.8.42（142）。\n",
+  "tag_name": "v0.8.43",
+  "body": "- 修复「打开窗口」首次绑定文件夹素材后，若 Studio 页面超时或取消准备，再次点击「打开窗口」「上传并填写」或「终止发布」被旧预览哈希拦截（提示计划/绑定已变化且不拉起比特浏览器）的问题。\n- 首次绑定文件夹发布包时，队列与已保存预览在同一事务内同步更新绑定与快照哈希，重试无需先点「刷新任务」，且开窗重试不重复扫描素材目录，上传时继续保留文件校验。\n- macOS Apple Silicon 独立安装包更新至 0.8.43（143）。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
@@ -8,13 +8,13 @@
       "name": "SHA256SUMS",
       "size": 107,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.42/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.43/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.42-macOS-arm64.dmg",
-      "size": 292847180,
+      "name": "YouTube-Workbench-0.8.43-macOS-arm64.dmg",
+      "size": 291012071,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.42/YouTube-Workbench-0.8.42-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.43/YouTube-Workbench-0.8.43-macOS-arm64.dmg"
     }
   ]
 }
