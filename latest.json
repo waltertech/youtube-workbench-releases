@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.8.43",
-  "body": "- 修复「打开窗口」首次绑定文件夹素材后，若 Studio 页面超时或取消准备，再次点击「打开窗口」「上传并填写」或「终止发布」被旧预览哈希拦截（提示计划/绑定已变化且不拉起比特浏览器）的问题。\n- 首次绑定文件夹发布包时，队列与已保存预览在同一事务内同步更新绑定与快照哈希，重试无需先点「刷新任务」，且开窗重试不重复扫描素材目录，上传时继续保留文件校验。\n- macOS Apple Silicon 独立安装包更新至 0.8.43（143）。\n",
+  "tag_name": "v0.8.44",
+  "body": "发布辅助的待核查任务新增「重新填入文案图片」。在原 Studio 上传草稿中替换标题、说明和封面，视频保持原上传进度，最终发布由操作者确认。请保留原上传弹框。升级前已开始的任务继续在原窗口手动填写。\n\nmacOS Apple Silicon 安装包支持应用内更新。发布附件内附 SHA-256 校验文件。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
@@ -8,13 +8,13 @@
       "name": "SHA256SUMS",
       "size": 107,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.43/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.44/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.43-macOS-arm64.dmg",
-      "size": 291012071,
+      "name": "YouTube-Workbench-0.8.44-macOS-arm64.dmg",
+      "size": 298067630,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.43/YouTube-Workbench-0.8.43-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.44/YouTube-Workbench-0.8.44-macOS-arm64.dmg"
     }
   ]
 }
