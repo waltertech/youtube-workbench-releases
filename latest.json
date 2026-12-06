@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.8.45",
-  "body": "修复发布辅助中的「重新填入文案图片」按钮。已进入「待人工发布」或「待核查」的旧任务现在也会显示入口。\n\n对于没有草稿标记的任务，请保留原 Studio 上传弹框，确认当前打开的是该任务。工作台核对频道和视频文件名后会替换标题、说明和封面。原视频继续上传，最终发布由操作者确认。\n",
+  "tag_name": "v0.8.46",
+  "body": "发布辅助的「重新填入文案图片」调整为卡片操作区末尾的小号文字按钮，位于「查看详情」之后。点击后仍在原 Studio 草稿中补填标题、说明和封面。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
@@ -8,13 +8,13 @@
       "name": "SHA256SUMS",
       "size": 107,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.45/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.46/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.45-macOS-arm64.dmg",
-      "size": 299587446,
+      "name": "YouTube-Workbench-0.8.46-macOS-arm64.dmg",
+      "size": 297907547,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.45/YouTube-Workbench-0.8.45-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.46/YouTube-Workbench-0.8.46-macOS-arm64.dmg"
     }
   ]
 }
