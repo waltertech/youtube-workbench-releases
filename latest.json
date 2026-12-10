@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.8.46",
-  "body": "发布辅助的「重新填入文案图片」调整为卡片操作区末尾的小号文字按钮，位于「查看详情」之后。点击后仍在原 Studio 草稿中补填标题、说明和封面。\n",
+  "tag_name": "v0.8.47",
+  "body": "外置盘掉线导致剪辑无法执行时，任务保留在队列，每隔 1 分钟检查并重试。磁盘恢复后，任务按原顺序和批次并行上限继续。\n\n磁盘在线时的缺素材、目录身份不一致和编码故障继续按普通失败处理。重新挂载后仍会核对素材和导出目录，避免误用同名磁盘。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
@@ -8,13 +8,13 @@
       "name": "SHA256SUMS",
       "size": 107,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.46/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.47/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.46-macOS-arm64.dmg",
-      "size": 297907547,
+      "name": "YouTube-Workbench-0.8.47-macOS-arm64.dmg",
+      "size": 296165323,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.46/YouTube-Workbench-0.8.46-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.47/YouTube-Workbench-0.8.47-macOS-arm64.dmg"
     }
   ]
 }
