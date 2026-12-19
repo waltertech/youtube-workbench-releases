@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.8.47",
-  "body": "外置盘掉线导致剪辑无法执行时，任务保留在队列，每隔 1 分钟检查并重试。磁盘恢复后，任务按原顺序和批次并行上限继续。\n\n磁盘在线时的缺素材、目录身份不一致和编码故障继续按普通失败处理。重新挂载后仍会核对素材和导出目录，避免误用同名磁盘。\n",
+  "tag_name": "v0.8.48",
+  "body": "剪辑制作的「优先音乐播放轮数」新增「智能推荐」，新建方案默认启用。每条任务按一轮歌单的原始总时长，选择累计达到 30 分钟的最少完整轮数。单轮满 30 分钟只播一轮，5 分钟的歌单播 6 轮，每轮顺序相同。\n\n直接使用入库时长，生成方案时无需额外分析音频。去静音和交叉淡化可能让成片略短。保留手动 1～4 轮的原有规则和已保存方案。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
@@ -8,13 +8,13 @@
       "name": "SHA256SUMS",
       "size": 107,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.47/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.48/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.47-macOS-arm64.dmg",
-      "size": 296165323,
+      "name": "YouTube-Workbench-0.8.48-macOS-arm64.dmg",
+      "size": 265946841,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.47/YouTube-Workbench-0.8.47-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.48/YouTube-Workbench-0.8.48-macOS-arm64.dmg"
     }
   ]
 }
