@@ -1,20 +1,26 @@
 {
-  "tag_name": "v0.8.48",
-  "body": "剪辑制作的「优先音乐播放轮数」新增「智能推荐」，新建方案默认启用。每条任务按一轮歌单的原始总时长，选择累计达到 30 分钟的最少完整轮数。单轮满 30 分钟只播一轮，5 分钟的歌单播 6 轮，每轮顺序相同。\n\n直接使用入库时长，生成方案时无需额外分析音频。去静音和交叉淡化可能让成片略短。保留手动 1～4 轮的原有规则和已保存方案。\n",
+  "tag_name": "v0.8.49",
+  "body": "批量归档时，不同素材的任务可并行核对和回写飞书。相同素材或计划依次处理，跨盘归档单独排队，最多同时处理两条。展开「归档结果」可查看每条任务的排队、执行、文件复制和回写耗时。保留文件校验和失败重试。\n\nWindows x64 首次请手动安装 0.8.49。以后可在「本机设置 → 检查更新」下载、校验并打开安装包。Mac 继续使用原更新入口。安装前请等进行中的任务结束并退出工作台。\n\nWindows 安装包未签名，Mac 安装包为本地签名，未公证。请认准本仓库的安装包和 SHA256SUMS。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
       "name": "SHA256SUMS",
-      "size": 107,
+      "size": 220,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.48/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.49/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.48-macOS-arm64.dmg",
-      "size": 265946841,
+      "name": "YouTube-Workbench-0.8.49-macOS-arm64.dmg",
+      "size": 265947214,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.48/YouTube-Workbench-0.8.48-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.49/YouTube-Workbench-0.8.49-macOS-arm64.dmg"
+    },
+    {
+      "name": "YouTube-Workbench-0.8.49-Windows-x64-Setup.exe",
+      "size": 36086125,
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.49/YouTube-Workbench-0.8.49-Windows-x64-Setup.exe"
     }
   ]
 }

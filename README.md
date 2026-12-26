@@ -1,27 +1,18 @@
 # YouTube 工作台下载
 
-[下载 v0.7.0 独立安装版](https://github.com/waltertech/youtube-workbench-releases/releases/tag/v0.7.0)
+[下载最新正式版和 SHA256SUMS](https://github.com/waltertech/youtube-workbench-releases/releases/latest)
 
-系统要求：**Apple Silicon（M 系列）Mac，macOS 26 或更新版本**。暂不提供 Intel Mac 或 Windows 安装包。
+## 首次安装
 
-## 安装
-
-下载 `YouTube-Workbench-0.7.0-macOS-arm64.dmg`，将「YouTube 工作台」拖入 Applications 后启动。
-
-安装包内置 Python、FFmpeg、NumPy、Codex CLI、OCR 与封面组件，无需开发项目、Homebrew 或 Xcode。首次启动自动检测组件并准备本机工作空间。AI 功能需自行登录 Codex 或配置相应服务，离线制作不要求登录。
-
-此包尚未完成 Apple Developer ID 签名与公证；首次打开若被 macOS 拦截，需要用户在系统「隐私与安全性」中确认来源。已通过隔离 HOME/PATH、只读 DMG 运行验证，但未在另一台物理新 Mac 上测试。
+- **Windows 10 或更新版本，x64**。下载文件名以 `Windows-x64-Setup.exe` 结尾的安装包，按提示为当前用户安装。安装包尚未签名。扫描媒体需要在 PATH 中配置 FFmpeg 和 FFprobe。Windows 版暂不支持剪辑导出和 Mac 原生封面执行器。
+- **Apple Silicon Mac，macOS 26 或更新版本**。下载文件名以 `macOS-arm64.dmg` 结尾的安装包，将「YouTube 工作台」拖入 Applications。Mac 版内置 Python、FFmpeg、NumPy、Codex CLI、OCR 与封面组件。安装包尚未完成 Apple Developer ID 签名与公证。
 
 ## 更新
 
-右上角下载图标或「本机设置 → 检查更新」，弹框显示更新内容、下载进度，支持取消和重试。下载完毕校验 SHA256，点击「打开安装包」安装。替换应用前结束任务并退出旧版本。
+Windows 旧版请先手动安装 0.8.49。此后 Windows 和 Mac 均可点击右上角下载图标或「本机设置 → 检查更新」，查看更新说明并下载安装包，无需登录 GitHub。下载完成后，点击「打开安装包」。安装前请等待任务结束并退出工作台。
 
-用户数据和素材位于应用外；旧开发版用户可在首次检测页面选择「沿用旧版工作空间」，指向原来的 `.runtime` 目录，保留历史记录。
+应用会校验 SHA-256。手动下载时，可用同一版本的 `SHA256SUMS` 核对文件完整性。校验值不能替代系统代码签名。
 
-## 发布附件
+用户数据和素材位于应用外。旧开发版 Mac 用户可在首次检测页面选择「沿用旧版工作空间」，指向原来的 `.runtime` 目录，保留历史记录。
 
-- DMG：独立应用安装包。
-- SHA256SUMS：下载完整性校验，不等同于 Apple 签名。
-- YouTubeWorkbench-corresponding-sources.tar.gz：随附 FFmpeg 等开源组件的对应源码、构建配方及许可证；应用内另含第三方声明。
-
-本仓库仅公开分发安装产物。工作台业务源码与开发交接保存在私有仓库。
+本仓库用于分发安装产物和更新清单。业务代码仓库保持私有。应用内含第三方声明，随附开源组件的对应源码、构建配方及许可证见相关版本的 `YouTubeWorkbench-corresponding-sources.tar.gz`。
