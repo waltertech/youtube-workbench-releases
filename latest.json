@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.8.49",
-  "body": "批量归档时，不同素材的任务可并行核对和回写飞书。相同素材或计划依次处理，跨盘归档单独排队，最多同时处理两条。展开「归档结果」可查看每条任务的排队、执行、文件复制和回写耗时。保留文件校验和失败重试。\n\nWindows x64 首次请手动安装 0.8.49。以后可在「本机设置 → 检查更新」下载、校验并打开安装包。Mac 继续使用原更新入口。安装前请等进行中的任务结束并退出工作台。\n\nWindows 安装包未签名，Mac 安装包为本地签名，未公证。请认准本仓库的安装包和 SHA256SUMS。\n",
+  "tag_name": "v0.8.50",
+  "body": "macOS 批量剪辑支持外置盘在原路径重新连接。导出、重试、定时剪辑和贴图导出不再因设备号、目录编号或磁盘卷 UUID 改变而中断。旧任务无需重建方案。\n\n已因「导出磁盘或目录身份已变化」失败的任务，请在原路径恢复后点击「重试任务」。检测到外置盘仍离线时，任务继续每隔一分钟排队重试。若另一块盘使用相同路径，工作台会按当前路径写入，请确认导出位置。\n\n保留实际素材变化检查、原始音乐保护和同名文件防覆盖。Windows 同步更新版本，剪辑导出仍仅适用于 Mac。安装前请结束任务并退出工作台。\n",
   "draft": false,
   "prerelease": false,
   "assets": [
@@ -8,19 +8,19 @@
       "name": "SHA256SUMS",
       "size": 220,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.49/SHA256SUMS"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.50/SHA256SUMS"
     },
     {
-      "name": "YouTube-Workbench-0.8.49-macOS-arm64.dmg",
-      "size": 265947214,
+      "name": "YouTube-Workbench-0.8.50-macOS-arm64.dmg",
+      "size": 265910000,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.49/YouTube-Workbench-0.8.49-macOS-arm64.dmg"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.50/YouTube-Workbench-0.8.50-macOS-arm64.dmg"
     },
     {
-      "name": "YouTube-Workbench-0.8.49-Windows-x64-Setup.exe",
-      "size": 36086125,
+      "name": "YouTube-Workbench-0.8.50-Windows-x64-Setup.exe",
+      "size": 36082394,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.49/YouTube-Workbench-0.8.49-Windows-x64-Setup.exe"
+      "browser_download_url": "https://github.com/waltertech/youtube-workbench-releases/releases/download/v0.8.50/YouTube-Workbench-0.8.50-Windows-x64-Setup.exe"
     }
   ]
 }
